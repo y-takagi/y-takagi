@@ -4,7 +4,7 @@
   ❤️ macOS, Typescript, Emacs.
 
 ** Find Me At
-   - [[https://twitter.com/y_takagi][Twitter]]
+   - [[https://x.com/y_takagi][X]]
    - [[https://gist.github.com/y-takagi][Gist]]
    - [[https://atcoder.jp/users/ytakagi][Atcoder]]
 
