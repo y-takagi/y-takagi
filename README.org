@@ -1,15 +1,15 @@
 * y-takagi
-  is a web frontend/iOS/android app engineer.
-  Interested in Web Native.
-  ❤️ macOS, Typescript, Emacs.
+  is a UI/UX engineer. ❤️ Web
 
 ** Find Me At
    - [[https://x.com/y_takagi][X]]
-   - [[https://gist.github.com/y-takagi][Gist]]
+   - [[https://zenn.dev/ytakagi][Zenn]]
    - [[https://atcoder.jp/users/ytakagi][Atcoder]]
 
 ** Experience
-   - Freelance                   (2023 - Ongoing)
+   - GENDA Inc.
+     - Software Engineer         (2024 - Ongoing)
+   - Freelance                   (2023 - 2024)
      - Software Engineer
    - STANDARD Inc.               (2023 - 2023)
      - Software Engineer
